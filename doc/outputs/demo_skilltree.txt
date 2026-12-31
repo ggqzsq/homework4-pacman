@@ -1,0 +1,13 @@
+﻿
++====== Skill Tree ======+
+RootSkill
+| |-Attack
+| | |-Accelerate
+| | |-More One Life
+| |-Defense
+| | |-Cross Wall
+| | |-Unbeatable
++=======================+
+Total Skills: 7
+Skills Level(Tree Depth): 3
+Real Powerful Skills(Leaf count): 4
